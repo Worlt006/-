@@ -1,0 +1,19 @@
+# depslib dependency file v1.0
+1797332818 source:c:\users\user\onedrive\desktop\ одЅлоксѕ\ii курс\gilgamesh_v2\src\student.cpp
+	"Student.h"
+	<string>
+	<iostream>
+	<fstream>
+
+1797406742 c:\users\user\onedrive\desktop\ одЅлоксѕ\ii курс\gilgamesh_v2\include\student.h
+	<string>
+
+1797407112 source:c:\users\user\onedrive\desktop\ одЅлоксѕ\ii курс\gilgamesh_v2\main.cpp
+	<iostream>
+	<Student.h>
+	<windows.h>
+	<clocale>
+	<fstream>
+	<string>
+	<vector>
+
